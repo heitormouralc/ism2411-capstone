@@ -1,5 +1,7 @@
 # ISM2411 Capstone Project — Small-Business Loan Portfolio
 
+[Capstone video](https://usfedu-my.sharepoint.com/:v:/g/personal/heitorcampos_usf_edu/IQDf_I-2Rh6jQov4bQC_sOSGAdNtJejf34k8gPYaFJ2XSfI)
+
 ## Dataset Overview
 - **Source:** `capstone_finance.csv` (5,000 initial rows, 11 columns)
 - **Cleaned Output:** `data/capstone_finance_clean.csv` (4,947 clean rows)
